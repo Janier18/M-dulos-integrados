@@ -1,0 +1,23 @@
+http://localhost:8080/proyecto/login.jsp
+Login
+
+http://localhost:8080/proyecto/dashboard.jsp
+Dashboard o panel administrador
+
+http://localhost:8080/proyecto/index.html
+Index o menu empleado
+
+http://localhost:8080/proyecto/CompraServlet?accion=listar
+Compras
+
+http://localhost:8080/proyecto/VentaServlet?accion=listar
+Ventas
+
+http://localhost:8080/proyecto/ProductoServlet?accion=listar
+Producto
+
+http://localhost:8080/proyecto/DevolucionServlet?accion=listar
+Devoluciones
+
+http://localhost:8080/proyecto/UsuarioServlet?accion=listar
+Usuarios
